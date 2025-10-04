@@ -14,8 +14,6 @@ Este proyecto corresponde a la **Investigación No. 2** de la asignatura **Desar
 - **Nombre completo:** Rebeca Marcela Orozco Arévalo  
 - **Carnet:** OA241153  
 
-## Objetivos y Producto Esperado
-
 ### Tema Central
 El tema central de esta investigación es el **diseño de interfaces utilizando Jetpack Compose**.
 
